@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+httpx
+streamlit
+streamlit-autorefresh
+st-airtable-connection
+python-dotenv
+pyairtable<3

@@ -1,0 +1,133 @@
+# 🎯 QUICK START CARD
+
+**Print this or keep open in a browser tab while setting up.**
+
+---
+
+## Your Application Status
+
+✅ **Backend Ready** — FastAPI at `http://127.0.0.1:8000`  
+✅ **Dashboard Ready** — Streamlit at `http://localhost:8501`  
+✅ **Airtable Connected** — Base ID: `apprC55ykztX82Gbw`  
+✅ **Vapi CLI Method** — No external tunneling required  
+✅ **All Documentation** — In `docs/` folder  
+
+---
+
+## 🚀 ONE-CLICK LAUNCH
+
+```powershell
+.\start_all.ps1
+```
+
+**This opens 3 terminals:**
+1. Backend (FastAPI)
+2. Vapi CLI Listener
+3. Streamlit Dashboard
+
+**Wait 10 seconds for all to start.**
+
+---
+
+## ✅ What You Should See
+
+| Terminal | Expected Output |
+|----------|-----------------|
+| **#1 Backend** | `Uvicorn running on http://127.0.0.1:8000` |
+| **#2 Vapi CLI** | `Listening for Vapi events` `Forwarding to: http://localhost:8000/api/vapi/webhook` |
+| **#3 Dashboard** | `Local URL: http://localhost:8501` |
+
+---
+
+## 📍 Browser Tabs to Open
+
+| Tab | URL |
+|-----|-----|
+| Dashboard | http://localhost:8501 |
+| Vapi Dashboard | https://dashboard.vapi.ai |
+| Airtable | https://airtable.com |
+
+---
+
+## 🔧 Configure Vapi (5 mins)
+
+1. Open https://dashboard.vapi.ai
+2. Create/edit `Intelligent Sales Rep` assistant
+3. Set **System Prompt** (see `docs/VAPI_SETUP_AND_PROMPTS.md`)
+4. Set **Structured Output Schema** (see `docs/VAPI_SETUP_AND_PROMPTS.md`)
+5. **Publish**
+
+---
+
+## 📞 Test Call Flow
+
+1. ✅ All 3 terminals running
+2. 📱 In Vapi dashboard, initiate outbound call
+3. 🎧 Call completes
+4. 🔔 **Terminal #2** shows: `Received end-of-call-report`
+5. ✅ **Terminal #1** shows: `Airtable sync succeeded`
+6. 📊 **Refresh Dashboard** → Call appears in table
+
+---
+
+## 📚 Documentation Quick Links
+
+| Stuck On | Read This |
+|----------|-----------|
+| Setup process | `docs/QUICK_REFERENCE_LOCAL_SETUP.md` |
+| Configuration checklist | `docs/SETUP_CHECKLIST.md` |
+| Vapi agent setup | `docs/VAPI_SETUP_AND_PROMPTS.md` |
+| Troubleshooting | `docs/END_TO_END_RUNBOOK.md` |
+| All docs | `docs/DOCUMENTATION_INDEX.md` |
+
+---
+
+## 🔑 Your Credentials (Already Configured)
+
+```
+Base ID:    apprC55ykztX82Gbw
+Table:      SalesCalls
+API Key:    ✅ In .env
+Streamlit:  ✅ In .streamlit/secrets.toml
+```
+
+---
+
+## ⏱️ Typical Timeline
+
+| Step | Time |
+|------|------|
+| Run `start_all.ps1` | 10 sec |
+| All services start | 20 sec |
+| Vapi call placed | 30-60 sec |
+| Webhook arrives | 5 sec |
+| Data in Airtable | 2 sec |
+| Dashboard refresh | 3 sec |
+| **Total** | **~2-3 mins per call** |
+
+---
+
+## 🆘 Emergency Troubleshooting
+
+| Problem | Quick Fix |
+|---------|-----------|
+| Services won't start | Check `docs/SETUP_CHECKLIST.md` |
+| Dashboard shows "No data" | Refresh page; check Airtable |
+| Vapi CLI command not found | `npm install -g @vapi-ai/sdk` |
+| Airtable error | Check `.env` credentials |
+| No webhook received | Confirm Vapi CLI terminal running |
+
+---
+
+## 🎯 Success = All 3 Working
+
+✅ Backend responds to `http://127.0.0.1:8000/health` → `{"status":"healthy"}`  
+✅ Dashboard loads at `http://localhost:8501` with metrics  
+✅ Airtable has `SalesCalls` table with 7 fields  
+✅ Vapi CLI terminal shows "Listening for Vapi events"  
+
+---
+
+**Next Step:** Run `.\start_all.ps1` and place a test call! 🚀
+
+For detailed setup, open `docs/QUICK_REFERENCE_LOCAL_SETUP.md` in your editor.
